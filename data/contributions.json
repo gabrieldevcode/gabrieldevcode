@@ -2,41 +2,6 @@
  "user": "gabrieldevcode",
  "days": [
   {
-   "date": "2025-12-14",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-15",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-16",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-17",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-18",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-19",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-20",
-   "level": 0,
-   "count": 0
-  },
-  {
    "date": "2025-12-21",
    "level": 0,
    "count": 0
@@ -1854,12 +1819,17 @@
   {
    "date": "2026-12-19",
    "level": 1,
-   "count": 1
+   "count": 18
+  },
+  {
+   "date": "2026-12-20",
+   "level": 0,
+   "count": 0
   }
  ],
  "stats": {
-  "total": 1999,
-  "days_tracked": 371,
+  "total": 2016,
+  "days_tracked": 365,
   "active_days": 139,
   "current_streak": 5,
   "longest_streak": 59,
@@ -1867,8 +1837,8 @@
    "date": "2026-09-09",
    "count": 186
   },
-  "first_date": "2025-12-14",
-  "last_date": "2026-12-19"
+  "first_date": "2025-12-21",
+  "last_date": "2026-12-20"
  },
- "generated_at": "2026-12-19"
+ "generated_at": "2026-12-20"
 }
