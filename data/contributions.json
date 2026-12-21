@@ -1823,22 +1823,27 @@
   },
   {
    "date": "2026-12-20",
-   "level": 0,
-   "count": 0
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-21",
+   "level": 1,
+   "count": 1
   }
  ],
  "stats": {
-  "total": 2016,
-  "days_tracked": 365,
-  "active_days": 139,
-  "current_streak": 5,
+  "total": 2018,
+  "days_tracked": 366,
+  "active_days": 141,
+  "current_streak": 7,
   "longest_streak": 59,
   "best_day": {
    "date": "2026-09-09",
    "count": 186
   },
   "first_date": "2025-12-21",
-  "last_date": "2026-12-20"
+  "last_date": "2026-12-21"
  },
- "generated_at": "2026-12-20"
+ "generated_at": "2026-12-21"
 }
