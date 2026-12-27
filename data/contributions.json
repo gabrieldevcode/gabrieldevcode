@@ -2,41 +2,6 @@
  "user": "gabrieldevcode",
  "days": [
   {
-   "date": "2025-12-21",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-22",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-23",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-24",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-25",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-26",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-27",
-   "level": 0,
-   "count": 0
-  },
-  {
    "date": "2025-12-28",
    "level": 0,
    "count": 0
@@ -1253,7 +1218,7 @@
   },
   {
    "date": "2026-08-28",
-   "level": 2,
+   "level": 1,
    "count": 19
   },
   {
@@ -1273,7 +1238,7 @@
   },
   {
    "date": "2026-09-01",
-   "level": 2,
+   "level": 1,
    "count": 19
   },
   {
@@ -1308,7 +1273,7 @@
   },
   {
    "date": "2026-09-08",
-   "level": 4,
+   "level": 3,
    "count": 61
   },
   {
@@ -1323,7 +1288,7 @@
   },
   {
    "date": "2026-09-11",
-   "level": 3,
+   "level": 2,
    "count": 42
   },
   {
@@ -1453,7 +1418,7 @@
   },
   {
    "date": "2026-10-07",
-   "level": 4,
+   "level": 3,
    "count": 57
   },
   {
@@ -1483,7 +1448,7 @@
   },
   {
    "date": "2026-10-13",
-   "level": 4,
+   "level": 3,
    "count": 57
   },
   {
@@ -1508,7 +1473,7 @@
   },
   {
    "date": "2026-10-18",
-   "level": 2,
+   "level": 1,
    "count": 19
   },
   {
@@ -1533,7 +1498,7 @@
   },
   {
    "date": "2026-10-23",
-   "level": 2,
+   "level": 1,
    "count": 19
   },
   {
@@ -1663,7 +1628,7 @@
   },
   {
    "date": "2026-11-18",
-   "level": 3,
+   "level": 2,
    "count": 41
   },
   {
@@ -1693,7 +1658,7 @@
   },
   {
    "date": "2026-11-24",
-   "level": 2,
+   "level": 1,
    "count": 20
   },
   {
@@ -1853,22 +1818,27 @@
   },
   {
    "date": "2026-12-26",
+   "level": 4,
+   "count": 86
+  },
+  {
+   "date": "2026-12-27",
    "level": 0,
    "count": 0
   }
  ],
  "stats": {
-  "total": 2056,
-  "days_tracked": 371,
-  "active_days": 144,
-  "current_streak": 11,
+  "total": 2142,
+  "days_tracked": 365,
+  "active_days": 145,
+  "current_streak": 12,
   "longest_streak": 59,
   "best_day": {
    "date": "2026-09-09",
    "count": 186
   },
-  "first_date": "2025-12-21",
-  "last_date": "2026-12-26"
+  "first_date": "2025-12-28",
+  "last_date": "2026-12-27"
  },
- "generated_at": "2026-12-26"
+ "generated_at": "2026-12-27"
 }
