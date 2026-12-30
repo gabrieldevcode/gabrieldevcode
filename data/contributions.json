@@ -1213,7 +1213,7 @@
   },
   {
    "date": "2026-08-27",
-   "level": 2,
+   "level": 1,
    "count": 24
   },
   {
@@ -1298,7 +1298,7 @@
   },
   {
    "date": "2026-09-13",
-   "level": 2,
+   "level": 1,
    "count": 23
   },
   {
@@ -1373,7 +1373,7 @@
   },
   {
    "date": "2026-09-28",
-   "level": 2,
+   "level": 1,
    "count": 25
   },
   {
@@ -1483,7 +1483,7 @@
   },
   {
    "date": "2026-10-20",
-   "level": 3,
+   "level": 2,
    "count": 45
   },
   {
@@ -1493,7 +1493,7 @@
   },
   {
    "date": "2026-10-22",
-   "level": 4,
+   "level": 3,
    "count": 72
   },
   {
@@ -1523,7 +1523,7 @@
   },
   {
    "date": "2026-10-28",
-   "level": 4,
+   "level": 3,
    "count": 67
   },
   {
@@ -1578,7 +1578,7 @@
   },
   {
    "date": "2026-11-08",
-   "level": 2,
+   "level": 1,
    "count": 25
   },
   {
@@ -1633,7 +1633,7 @@
   },
   {
    "date": "2026-11-19",
-   "level": 3,
+   "level": 2,
    "count": 48
   },
   {
@@ -1663,7 +1663,7 @@
   },
   {
    "date": "2026-11-25",
-   "level": 2,
+   "level": 1,
    "count": 23
   },
   {
@@ -1829,26 +1829,31 @@
   {
    "date": "2026-12-28",
    "level": 1,
-   "count": 1
+   "count": 2
   },
   {
    "date": "2026-12-29",
-   "level": 0,
-   "count": 0
+   "level": 4,
+   "count": 103
+  },
+  {
+   "date": "2026-12-30",
+   "level": 1,
+   "count": 4
   }
  ],
  "stats": {
-  "total": 2174,
-  "days_tracked": 367,
-  "active_days": 147,
-  "current_streak": 14,
+  "total": 2282,
+  "days_tracked": 368,
+  "active_days": 149,
+  "current_streak": 16,
   "longest_streak": 59,
   "best_day": {
    "date": "2026-09-09",
    "count": 186
   },
   "first_date": "2025-12-28",
-  "last_date": "2026-12-29"
+  "last_date": "2026-12-30"
  },
- "generated_at": "2026-12-29"
+ "generated_at": "2026-12-30"
 }
